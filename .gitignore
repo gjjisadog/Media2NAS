@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+*.log
+aipan-search-skill/preferences.json
+tests/test_quark_installer.py
